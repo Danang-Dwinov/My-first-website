@@ -1,0 +1,397 @@
+.profile-page {
+  margin:0px;
+  padding:0px;
+  display:none;
+}
+.container-profile-header {
+  margin:0px;
+  padding:0px;
+  background-color: red;
+  display:flex;
+  width:100%;
+  height: 160px;
+}
+@media (min-height:768px){
+  .container-profile-header{
+    height: 300px;
+  }
+}
+
+.container-img-profile {
+  border: 0px solid;
+  width: 100%;
+}
+#img-profile {
+  width: 128px;
+  height: 126px;
+  border-radius: 100%;
+  border-color: lightgrey;
+  margin:15px;
+}
+@media (min-width:768px){
+  #img-profile{
+    width:252px;
+    height: 250px;
+    margin:25px;
+  }
+}
+
+.data-profile-head{
+  border:0px solid;
+  width: 100%;
+  position: relative;
+}
+#username-text-head{
+  border: 0px solid;
+  font-size: 25px;
+  color:white;
+  position: absolute;
+  top:33px;
+}
+#email-text-head {
+  border: 0px solid;
+  font-size: 12px;
+  color:white;
+  position: absolute;
+  top:78px;
+}
+@media (min-width:768px){
+  #username-text-head{
+    font-size: 35px;
+    position: absolute;
+    top:70px;
+  }
+  #email-text-head{
+    font-size: 19px;
+    position: absolute;
+    top:135px;
+  }
+}
+
+.main-profile {
+  display:flex;
+  align-items: center;
+  width: 100%;
+}
+.fitur-profile {
+  border-bottom: 1px solid;
+  border-color: lightgrey;
+  height:40px;
+  position: relative;
+}
+.button-fitur-profile{
+  display:block;
+  color:black;
+  margin-left: 7px;
+  margin-block: 10px;
+  font-size: 16px;
+  position: absolute;
+  text-decoration: none;
+  width: 100%;
+}
+.button-fitur-profile:hover{
+  color:#202121;
+  background-color: white;
+}
+@media (min-width:768px){
+  .fitur-profile{
+    height: 80px;
+  }
+  .button-fitur-profile{
+    margin-left: 22px;
+    margin-block: 20px;
+    font-size: 30px;
+  }
+}
+
+.page-detail-profile {
+  margin:0px;
+  padding:0px;
+  text-align: center;
+  display:none;
+}
+#detail-img-profile{
+  height: 140px;
+  width: 144px;
+}
+.detail-profile{
+  border-block:1px solid;
+  border-color: lightgrey;
+}
+.text-detail-profile{
+  display:inline-block;
+  font-size: 16px;
+  margin-left:7px;
+  margin-block:10px;
+}
+@media (min-width:768px){
+  #detail-img-profile{
+    height: 240px;
+    width: 246px;
+  }
+  .text-detail-profile{
+    font-size: 26px;
+    margin-left:22px;
+    margin-block:20px;
+  }
+}
+
+.head-page-detail{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-detail{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-detail:hover{
+  background-color: #f1f1f1;
+}
+#text-detail-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+/*Page Favorit profile*/
+.page-favorit-profile{
+  display:none;
+}
+
+.head-page-favorit{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-favorit{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-favorit:hover{
+  background-color: #f1f1f1;
+}
+#text-favorit-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+.page-notif-profile{
+  display:none;
+}
+
+.head-page-notif{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-notif{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-notif:hover{
+  background-color: #f1f1f1;
+}
+#text-notif-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+.page-privacy-profile{
+  display:none;
+}
+
+.head-page-privacy{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-privacy{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-privacy:hover{
+  background-color: #f1f1f1;
+}
+#text-privacy-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+.page-help-profile{
+  display:none;
+}
+
+.head-page-help{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-help{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-help:hover{
+  background-color: #f1f1f1;
+}
+#text-help-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+.page-about-profile{
+  display:none;
+}
+
+.head-page-about{
+  border:0px solid;
+  border-color: black;
+  display:flex;
+  position: relative;
+  top:0px;
+  margin:0px;
+  padding:0px;
+  width: 100%;
+  height: 58px;
+}
+#link-back-about{
+  font-size:46px;
+  color:black;
+  text-decoration: none;
+  position: absolute;
+  top:7px;
+  left:0px;
+  padding-inline: 10px;
+}
+#link-back-about:hover{
+  background-color: #f1f1f1;
+}
+#text-about-head{
+  font-size: 24px;
+  margin:0px;
+  position: absolute;
+  top:18px;
+  left:50px;
+}
+
+.page-logout-profile{
+  
+}
+
+.profile-footer {
+  background-color: red;
+  position: fixed;
+  bottom: 0px;
+  width: 100%;
+  left:0px;
+  padding: 0px;
+  margin:0px;
+}
+.profile-footer-list {
+  border: 0px solid;
+  position:relative;
+  display:flex;
+  text-align: center;
+  align-items: center;
+  width: 100%;
+  padding-block:17px;
+}
+.profile-footer-link {
+  border: 0px solid;
+  text-decoration: none;
+  font-size: 18px;
+  width: 50%;
+  color:white;
+  background-color: red;
+}
+.profile-footer-link:hover{
+  color:#e0e0e0;
+  background-color: red;
+}
+#profile-footer-home {
+  display:inline-block;
+  position: absolute;
+  left: 0px;
+}
+#profile-footer-profile {
+  display:inline-block;
+  position: absolute;
+  right:0px;
+}
+@media (min-width:768px){
+  .profile-footer-list{
+    padding-block:30px;
+  }
+  .profile-footer-link{
+    font-size: 33px;
+  }
+}
