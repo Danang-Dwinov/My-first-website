@@ -63,6 +63,7 @@
   padding:7px;
   display: block;
   float: left;
+  font-size: 15px;
 }
 .home-nav-link:hover{
   background-color: #242424;
@@ -109,7 +110,8 @@
 @media(min-width:768px){
   .home-nav-link{
     padding:8px;
-    padding-inline:40px
+    padding-inline:18px;
+    font-size: 16px;
   }
 }
 
@@ -157,31 +159,29 @@
   text-align: center;
   align-items: center;
   width: 100%;
-  padding-block:17px;
-}
-.home-footer-link {
-  border: 0px solid;
-  text-decoration: none;
-  font-size: 18px;
-  width: 50%;
-  color:white;
-  background-color: red;
+  padding-block:22px;
 }
 #home-footer-home{
   display:inline-block;
   position:absolute;
   left: 0px;
+  width:50%;
+  color:white;
+  font-size: 21px;
 }
 #home-footer-profile{
   display:inline-block;
   position: absolute;
   right: 0px;
+  width:50%;
+  color:white;
+  font-size: 21px;
 }
 @media (min-width:768px){
   .home-footer-list{
-    padding-block:30px;
+    padding-block:25px;
   }
   .home-footer-link{
-    font-size: 33px;
+    font-size: 25px;
   }
 }

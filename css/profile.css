@@ -363,29 +363,23 @@
   text-align: center;
   align-items: center;
   width: 100%;
-  padding-block:17px;
+  padding-block:22px;
 }
-.profile-footer-link {
-  border: 0px solid;
-  text-decoration: none;
-  font-size: 18px;
-  width: 50%;
-  color:white;
-  background-color: red;
-}
-.profile-footer-link:hover{
-  color:#e0e0e0;
-  background-color: red;
-}
-#profile-footer-home {
+#profile-footer-home{
   display:inline-block;
-  position: absolute;
+  position:absolute;
   left: 0px;
+  width:50%;
+  color:white;
+  font-size: 21px;
 }
-#profile-footer-profile {
+#profile-footer-profile{
   display:inline-block;
   position: absolute;
-  right:0px;
+  right: 0px;
+  width:50%;
+  color:white;
+  font-size: 21px;
 }
 @media (min-width:768px){
   .profile-footer-list{
