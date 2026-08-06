@@ -17,6 +17,11 @@ const pagepopuler = document.getElementById("page-populer");
 const pageeconomy = document.getElementById("page-economy");
 const pagetecnology = document.getElementById("page-tecnology");
 const pagemarket = document.getElementById("page-market");
+const pagefinance = document.getElementById("page-finance");
+const pagepolitics = document.getElementById("page-politics");
+const pageai = document.getElementById("page-ai");
+const pageworld = document.getElementById("page-world");
+const pagesport = document.getElementById("page-sport");
 
 const navlatestbtn = document.getElementById("nav-latest");
 const navheadlinebtn = document.getElementById("nav-headline");
@@ -24,6 +29,11 @@ const navpopulerbtn = document.getElementById("nav-populer");
 const naveconomybtn = document.getElementById("nav-economy");
 const navtecnologybtn = document.getElementById("nav-tecnology");
 const navmarketbtn = document.getElementById("nav-market");
+const navfinancebtn = document.getElementById("nav-finance");
+const navpoliticsbtn = document.getElementById("nav-politics");
+const navaibtn = document.getElementById("nav-ai");
+const navworldbtn = document.getElementById("nav-world");
+const navsportbtn = document.getElementById("nav-sport");
 
 const pageProfileToHomebtn = document.getElementById("profile-footer-home");
 
@@ -59,7 +69,6 @@ function(event){
   loginpage.style.display="none";
   homepage.style.display="block";
 });
-
 signupbtn.addEventListener("click",
 function(event){
   event.preventDefault();
@@ -67,61 +76,6 @@ function(event){
   dataProfileDetail();
   loginpage.style.display="none";
   homepage.style.display="block";
-});
-
-navlatestbtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="block";
-  pageheadline.style.display="none";
-  pagepopuler.style.display="none";
-  pageeconomy.style.display="none";
-  pagetecnology.style.display="none";
-  pagemarket.style.display="none";
-});
-navheadlinebtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="none";
-  pageheadline.style.display="block";
-  pagepopuler.style.display="none";
-  pageeconomy.style.display="none";
-  pagetecnology.style.display="none";
-  pagemarket.style.display="none";
-});
-navpopulerbtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="none";
-  pageheadline.style.display="none";
-  pagepopuler.style.display="block";
-  pageeconomy.style.display="none";
-  pagetecnology.style.display="none";
-  pagemarket.style.display="none";
-});
-naveconomybtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="none";
-  pageheadline.style.display="none";
-  pagepopuler.style.display="none";
-  pageeconomy.style.display="block";
-  pagetecnology.style.display="none";
-  pagemarket.style.display="none";
-});
-navtecnologybtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="none";
-  pageheadline.style.display="none";
-  pagepopuler.style.display="none";
-  pageeconomy.style.display="none";
-  pagetecnology.style.display="block";
-  pagemarket.style.display="none";
-});
-navmarketbtn.addEventListener("click", 
-function(){
-  pagelatest.style.display="none";
-  pageheadline.style.display="none";
-  pagepopuler.style.display="none";
-  pageeconomy.style.display="none";
-  pagetecnology.style.display="none";
-  pagemarket.style.display="block";
 });
 
 optionlogin.addEventListener("click", function(){
@@ -134,7 +88,6 @@ optionlogin.addEventListener("click", function(){
   optionsignup.style.backgroundColor="white";
   optionsignup.style.color="black";
 });
-
 optionsignup.addEventListener("click", function(){
   formlogin.style.display="none";
   formsignup.style.display="block";
@@ -146,12 +99,166 @@ optionsignup.addEventListener("click", function(){
   optionsignup.style.color="white";
 });
 
+navlatestbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="block";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navheadlinebtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="block";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navpopulerbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="block";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+naveconomybtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="block";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navtecnologybtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="block";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navmarketbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="block";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navfinancebtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="block";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navpoliticsbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="block";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navaibtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="block";
+  pageworld.style.display="none";
+  pagesport.style.display="none";
+});
+navworldbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="block";
+  pagesport.style.display="none";
+});
+navsportbtn.addEventListener("click", 
+function(){
+  pagelatest.style.display="none";
+  pageheadline.style.display="none";
+  pagepopuler.style.display="none";
+  pageeconomy.style.display="none";
+  pagetecnology.style.display="none";
+  pagemarket.style.display="none";
+  pagefinance.style.display="none";
+  pagepolitics.style.display="none";
+  pageai.style.display="none";
+  pageworld.style.display="none";
+  pagesport.style.display="block";
+});
+
 // Navigasi footer//
 homeToProfilebtn.addEventListener("click", function(){
   homepage.style.display="none";
   profilepage.style.display="block";
 });
-
 profileToHomebtn.addEventListener("click", function(){
   homepage.style.display="block";
   profilepage.style.display="none";

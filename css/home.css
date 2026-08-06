@@ -38,12 +38,13 @@
   font-size: 15px;
   color:#dedede;
 }
+
+/*Navigation Bar header*/
 .home-nav {
   position: sticky;
   top:0px;
   z-index:999;
 }
-/*Navigation Bar header*/
 .home-nav-list {
   border: 2px solid;
   background-color: black;
@@ -66,12 +67,10 @@
 .home-nav-link:hover{
   background-color: #242424;
 }
-
 .title-nav-home {
   margin-right: auto;
   margin:9px;
-  margin-top: 25px;
-  margin-bottom: 25px;
+  margin-block: 25px;
   border: 0px solid;
 }
 .page-latest{
@@ -91,6 +90,27 @@
 }
 .page-market{
   display:none;
+}
+.page-finance{
+  display:none;
+}
+.page-politics{
+  display:none;
+}
+.page-ai{
+  display:none;
+}
+.page-world{
+  display:none;
+}
+.page-sport{
+  display:none;
+}
+@media(min-width:768px){
+  .home-nav-link{
+    padding:8px;
+    padding-inline:40px
+  }
 }
 
 .news-card {
